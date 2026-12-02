@@ -49,7 +49,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=postgresql,sqlite,mysql" />
 </p>
-
 ## 🛠️ Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />

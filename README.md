@@ -94,7 +94,6 @@ Reelo is a short-video and social media website built using Django, featuring us
 StudyBee is an e-learning platform built using Django, designed for students to access online courses, live classes, recorded lectures, study materials, and track their learning progress. 🚀
 
 ## 🎯 Current Goals
-
 - Master Python & Django
 - Become a Full Stack Developer
 - Improve Java & Data Structures

@@ -43,7 +43,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=django,fastapi" />
 </p>
-
 ## 🗄️ Database
 <p>
   <img src="https://skillicons.dev/icons?i=postgresql,sqlite,mysql" />

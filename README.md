@@ -96,7 +96,6 @@ StudyBee is an e-learning platform built using Django, designed for students to 
 - Prepare for software development placements
 <div align="center">
 ### 🔥 Keep coding! 🧗‍♂️
-
 **Code → Learn → Build → Improve → Repeat 🚀**
 ### 🚀 Thanks for visiting my profile!
 

@@ -23,7 +23,8 @@
 </a>
 ⭐⭐⭐
 </div>
-## 🧑‍💻 About Me
+
+🧑‍💻 About Me
 - 🎓 BCA Student
 - 🌐 Aspiring Full Stack Developer
 - 🐍 Currently working with Python & Django
@@ -31,30 +32,34 @@
 - 🗄️ Working with PostgreSQL & SQLite
 - 🤖 Interested in AI & Machine Learning
 - 🚀 Building practical projects to improve my development skills
-## 🛠️ Technologies / 💻 Languages
+🛠️ Technologies / 💻 Languages
 <p>
   <img src="https://skillicons.dev/icons?i=c,python,java,js" />
 </p>
-## 🎨 Frontend
+
+🎨 Frontend
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 </p>
-## ⚙️ Backend
+
+ ⚙️ Backend
 <p>
   <img src="https://skillicons.dev/icons?i=django,fastapi" />
 </p>
-## 🗄️ Database
+
+🗄️ Database
 <p>
   <img src="https://skillicons.dev/icons?i=postgresql,sqlite,mysql" />
 </p>
-## 🛠️ Tools
+
+🛠️ Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-## 📌 COMPLETE Projects ✅
+📌 COMPLETE Projects ✅
 
-### 🛒 Easy Kart
+🛒 Easy Kart
 https://e-commerce-in.onrender.com
 <b> HOME </b>
 /
@@ -67,27 +72,28 @@ https://e-commerce-in.onrender.com
   <img src="./output%25203%20(1).jpg" width="31.5%" alt="Profile" align="right">
 </p>
 Django-based e-commerce platform featuring authentication, products, wishlist, cart, payments, orders and user profiles.
-### 🚀 FastAPI CRUD
+
+🚀 FastAPI CRUD
 
 <img src="./Screenshot%202026-09-13%20004411.png" width="33%" alt="fastapi_crud"/>
 FastAPI CRUD is a Python-based REST API project built with FastAPI, SQLAlchemy, and SQLite. It performs basic Create, Read, Update, and Delete (CRUD) operations for student records such as name, email, and course.
-### 📦 Inventory Management
+📦 Inventory Management
 Django inventory management system for products, categories, stock, CRUD operations and database records.
 
-###  💻 My Portfolio 
+💻 My Portfolio 
 https://diwakarchaudhary07.github.io/my-portfolio/
 
 My Portfolio is a personal portfolio website built with HTML, CSS, and JavaScript, showcasing my skills, projects, achievements, certifications, and professional journey. 🚀
-### Work in Progress 🚧
+Work in Progress 🚧
 
-### Reelo 🎬
+Reelo 🎬
 
 Reelo is a short-video and social media website built using Django, featuring user profiles, reels, likes, comments, messaging, notifications, search, and content sharing. 🚀
 
-### StudyBee 📚
+StudyBee 📚
 StudyBee is an e-learning platform built using Django, designed for students to access online courses, live classes, recorded lectures, study materials, and track their learning progress. 🚀
 
-## 🎯 Current Goals
+🎯 Current Goals
 - Master Python & Django
 - Become a Full Stack Developer
 - Improve Java & Data Structures
@@ -95,9 +101,9 @@ StudyBee is an e-learning platform built using Django, designed for students to 
 - Explore AI & Machine Learning
 - Prepare for software development placements
 <div align="center">
-### 🔥 Keep coding! 🧗‍♂️
+🔥 Keep coding! 🧗‍♂️
 **Code → Learn → Build → Improve → Repeat 🚀**
-### 🚀 Thanks for visiting my profile!
+🚀 Thanks for visiting my profile!
 
 ⭐ If you like my projects, consider giving them a star!
 Thank You for visiting my profile ✌️✌️✌️

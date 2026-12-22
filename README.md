@@ -92,6 +92,7 @@ Reelo 🎬
 
 Reelo is a short-video and social media website built using Django, featuring user profiles, reels, likes, comments, messaging, notifications, search, and content sharing. 🚀
 
+
 StudyBee 📚
 StudyBee is an e-learning platform built using Django, designed for students to access online courses, live classes, recorded lectures, study materials, and track their learning progress. 🚀
 
